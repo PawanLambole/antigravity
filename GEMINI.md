@@ -495,8 +495,13 @@ These rules apply globally across ALL projects, workspaces, and coding sessions 
 
 ## 5. Pre-Execution Change Preview Protocol (Mandatory Approval Gate)
 - **MANDATORY PREVIEW & APPROVAL EVERY TIME**: Before modifying, creating, or deleting ANY file(s), changing DB schemas/APIs, or installing dependencies across ANY project (including single-file updates and bug fixes, unless the user explicitly instructs to apply changes immediately without asking):
-  1. State a concise preview: **Target Files**, **What Will Change** (1–3 bullets), and **Purpose**.
-  2. Pause and ask:
+  1. Write the preview in **simple, plain language** (no messy mixed paragraphs, technical jargon, or raw git hashes).
+  2. Always use this clean, short structure with bullet points and numbered steps:
+     - **Goal**: 1 short sentence explaining why this change is needed.
+     - **Steps**: A numbered list (`1.`, `2.`, `3.`) of short, easy-to-read actions in plain words.
+     - **Files Affected**: A separate, clean bullet list of files or folders (group large folders like `FolderName/ (N files)` instead of mixing paths into prose).
+     - **Options** *(only if a decision is needed)*: Short 1-line bullets in plain words explaining each choice.
+  3. Pause and ask:
      `1. Plan`
      `2. Proceed Directly`
      and wait for user confirmation before altering any file on disk.

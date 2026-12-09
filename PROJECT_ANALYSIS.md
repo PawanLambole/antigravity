@@ -60,6 +60,8 @@ antigravity/
 ---
 
 ## 6. Recent Changes Changelog
+- **2026-12-10**:
+  - Updated Rule 5 (`Pre-Execution Change Preview Protocol`) in `GEMINI.md` to require simple, plain-language previews with numbered steps and clean bulleted file lists.
 - **2026-11-13**:
   - Initialized repository with full suite of local Antigravity global rules (`GEMINI.md`).
   - Added all global workflows (`projectauditproductionreadiness.md`, `projectfunctionalverification.md`, `projectknowledgearchitectureanalysis.md`, etc.).
