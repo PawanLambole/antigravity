@@ -43,6 +43,13 @@ The `GEMINI.md` file defines the core global invariants governing every session:
 | **`projectfunctionalverification.md`** | Functional Verification | Exhaustive verification across Admin, Agent, and Customer workflows to identify broken or missing functionality. |
 | **`impeccable.md`** | Impeccable Router | Context-aware router for all 24 `impeccable` UI/UX design commands (`/impeccable`). |
 | **`impeccable-*.md`** | Impeccable Shortcuts | Direct slash workflows: `init`, `document`, `shape`, `critique`, `audit`, `polish`, `harden`, `bolder`, `quieter`, `detect`. |
+| **`ui-ux-pro-max.md`** | UI UX Pro Max | Runs the `ui-ux-pro-max` design-system generator and UX search catalogs (`/ui-ux-pro-max`). |
+
+---
+
+## 🧠 Global Skills (`skills/`)
+
+- **`skills/ui-ux-pro-max/`**: Bundles [`nextlevelbuilder/ui-ux-pro-max-skill`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (`SKILL.md`, `data/`, `references/`, `scripts/search.py`) for UI/UX design-system generation, color/font pairings, and accessibility checks across projects.
 
 ---
 
@@ -74,7 +81,11 @@ Copy-Item .\GEMINI.md "$HOME\.gemini\GEMINI.md" -Force
 New-Item -ItemType Directory -Force "$HOME\.gemini\config\plugins\impeccable" | Out-Null
 Copy-Item .\plugins\impeccable\* "$HOME\.gemini\config\plugins\impeccable\" -Recurse -Force
 
-# 4. Install Global Workflows (all workflow .md files, excluding repo docs)
+# 4. Install Global Skills (ui-ux-pro-max)
+New-Item -ItemType Directory -Force "$HOME\.gemini\config\skills" | Out-Null
+Copy-Item .\skills\* "$HOME\.gemini\config\skills\" -Recurse -Force
+
+# 5. Install Global Workflows (all workflow .md files, excluding repo docs)
 New-Item -ItemType Directory -Force "$HOME\.gemini\config\global_workflows" | Out-Null
 Get-ChildItem -Filter *.md | Where-Object {
   $_.Name -notin @("README.md", "GEMINI.md", "PROJECT_ANALYSIS.md")
@@ -95,7 +106,11 @@ cp GEMINI.md ~/.gemini/GEMINI.md
 mkdir -p ~/.gemini/config/plugins/impeccable
 cp -r plugins/impeccable/* ~/.gemini/config/plugins/impeccable/
 
-# 4. Install Global Workflows (all workflow .md files, excluding repo docs)
+# 4. Install Global Skills (ui-ux-pro-max)
+mkdir -p ~/.gemini/config/skills
+cp -r skills/* ~/.gemini/config/skills/
+
+# 5. Install Global Workflows (all workflow .md files, excluding repo docs)
 mkdir -p ~/.gemini/config/global_workflows
 for f in *.md; do
   case "$f" in

@@ -20,6 +20,10 @@
 ```
 antigravity/
 ├── GEMINI.md                                  # Active Global Guidelines & Invariants for all workspaces
+├── plugins/impeccable/                        # Impeccable plugin (AGENTS.md rules, SKILL.md, scripts)
+├── skills/ui-ux-pro-max/                      # UI UX Pro Max global skill (SKILL.md, data/, scripts/)
+├── ui-ux-pro-max.md                           # Workflow: /ui-ux-pro-max design system generator
+├── impeccable*.md                             # Workflows: /impeccable and command shortcuts
 ├── projectauditandproductionreadiness.md      # Workflow: Audit and production readiness check (v1)
 ├── projectauditproductionreadiness.md         # Workflow: Audit and production readiness check (v2 with frontmatter)
 ├── projectfunctionalverification.md           # Workflow: Exhaustive functional and role-based verification
@@ -61,6 +65,7 @@ antigravity/
 
 ## 6. Recent Changes Changelog
 - **2026-12-10**:
+  - Added `skills/ui-ux-pro-max/` global skill, `ui-ux-pro-max.md` (`/ui-ux-pro-max`) workflow, and updated `README.md` multi-PC setup steps.
   - Updated Rule 5 (`Pre-Execution Change Preview Protocol`) in `GEMINI.md` to require simple, plain-language previews with numbered steps and clean bulleted file lists.
 - **2026-11-13**:
   - Initialized repository with full suite of local Antigravity global rules (`GEMINI.md`).
