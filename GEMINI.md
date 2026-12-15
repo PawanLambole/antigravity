@@ -505,6 +505,9 @@ These rules apply globally across ALL projects, workspaces, and coding sessions 
      `1. Plan`
      `2. Proceed Directly`
      and wait for user confirmation before altering any file on disk.
+  4. **Response Handling**:
+     - If the user replies **`1`** (or **`Plan`**): STOP without modifying any project files on disk and **immediately create the formal `implementation_plan.md` artifact** (`UserFacing: true`, `RequestFeedback: true`) containing the full step-by-step plan, target files, and verification steps.
+     - If the user replies **`2`** (or **`Proceed Directly`**): proceed immediately with implementing the previewed changes.
 
 ---
 

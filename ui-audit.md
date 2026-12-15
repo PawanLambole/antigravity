@@ -98,3 +98,6 @@ After presenting the complete audit report, **STOP without editing any files** a
 
 > **1. Plan**
 > **2. Proceed Directly**
+
+- If the user replies **`1`** (or **`Plan`**), keep all project files unchanged and **immediately create the formal `implementation_plan.md` artifact** (`UserFacing: true`, `RequestFeedback: true`).
+- If the user replies **`2`** (or **`Proceed Directly`**), proceed immediately with applying the fixes.

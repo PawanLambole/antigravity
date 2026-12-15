@@ -64,6 +64,8 @@ antigravity/
 ---
 
 ## 6. Recent Changes Changelog
+- **2026-12-15**:
+  - Updated Rule 5 (`GEMINI.md`) and `ui-audit.md` Step 5 so replying `1` (`Plan`) immediately creates the formal `implementation_plan.md` artifact without altering project files.
 - **2026-12-10**:
   - Added `skills/ui-ux-pro-max/` global skill, `ui-ux-pro-max.md` (`/ui-ux-pro-max`) workflow, and updated `README.md` multi-PC setup steps.
   - Updated Rule 5 (`Pre-Execution Change Preview Protocol`) in `GEMINI.md` to require simple, plain-language previews with numbered steps and clean bulleted file lists.
